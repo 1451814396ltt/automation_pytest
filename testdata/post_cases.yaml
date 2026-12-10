@@ -1,0 +1,10 @@
+- name: 回显普通 JSON
+  payload:
+    hello: world
+    num: 1
+
+- name: 回显嵌套对象
+  payload:
+    user:
+      name: tester
+      age: 18

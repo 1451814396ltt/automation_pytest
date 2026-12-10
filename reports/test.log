@@ -1,0 +1,411 @@
+2026-12-01 10:15:14,652 [INFO] >>> GET https://httpbin.org/get | params={'q': 'pytest'} json=None
+2026-12-01 10:15:20,606 [INFO] <<< status=200 | body={
+  "args": {
+    "q": "pytest"
+  },
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "GET",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/get?q=pytest"
+}
+
+2026-12-01 10:15:20,609 [INFO] >>> POST https://httpbin.org/post | params=None json={'hello': 'world', 'num': 1}
+2026-12-01 10:15:20,885 [INFO] <<< status=200 | body={
+  "args": {},
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Content-Length": "28",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "POST",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/post",
+  "data": "{\"hello\": \"world\", \"num\": 1}",
+  "files": {},
+  "form": {},
+  "json": {
+    "hello": "world",
+    "num": 1
+  }
+}
+
+2026-12-01 10:15:20,887 [INFO] >>> POST https://httpbin.org/post | params=None json={'user': {'name': 'tester', 'age': 18}}
+2026-12-01 10:15:21,169 [INFO] <<< status=200 | body={
+  "args": {},
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Content-Length": "39",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "POST",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/post",
+  "data": "{\"user\": {\"name\": \"tester\", \"age\": 18}}",
+  "files": {},
+  "form": {},
+  "json": {
+    "user": {
+      "age": 18,
+      "name": "tester"
+    }
+  }
+
+2026-12-01 10:15:21,171 [INFO] >>> GET https://httpbin.org/status/404 | params=None json=None
+2026-12-01 10:15:21,444 [INFO] <<< status=404 | body=
+2026-12-01 10:15:21,448 [INFO] >>> GET https://httpbin.org/headers | params=None json=None
+2026-12-01 10:15:21,721 [INFO] <<< status=200 | body={
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Authorization": "Bearer demo-token",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  }
+}
+
+2026-12-01 10:30:10,841 [INFO] >>> GET https://httpbin.org/get | params={'q': 'pytest'} json=None
+2026-12-01 10:30:16,816 [INFO] <<< status=200 | body={
+  "args": {
+    "q": "pytest"
+  },
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "GET",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/get?q=pytest"
+}
+
+2026-12-01 10:30:16,818 [INFO] >>> POST https://httpbin.org/post | params=None json={'hello': 'world', 'num': 1}
+2026-12-01 10:30:17,115 [INFO] <<< status=200 | body={
+  "args": {},
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Content-Length": "28",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "POST",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/post",
+  "data": "{\"hello\": \"world\", \"num\": 1}",
+  "files": {},
+  "form": {},
+  "json": {
+    "hello": "world",
+    "num": 1
+  }
+}
+
+2026-12-01 10:30:17,117 [INFO] >>> POST https://httpbin.org/post | params=None json={'user': {'name': 'tester', 'age': 18}}
+2026-12-01 10:30:17,396 [INFO] <<< status=200 | body={
+  "args": {},
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Content-Length": "39",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "POST",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/post",
+  "data": "{\"user\": {\"name\": \"tester\", \"age\": 18}}",
+  "files": {},
+  "form": {},
+  "json": {
+    "user": {
+      "age": 18,
+      "name": "tester"
+    }
+  }
+
+2026-12-01 10:30:17,398 [INFO] >>> GET https://httpbin.org/status/404 | params=None json=None
+2026-12-01 10:30:17,673 [INFO] <<< status=404 | body=
+2026-12-01 10:30:17,676 [INFO] >>> GET https://httpbin.org/headers | params=None json=None
+2026-12-01 10:30:17,951 [INFO] <<< status=200 | body={
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Authorization": "Bearer demo-token",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  }
+}
+
+2026-12-02 11:33:42,698 [INFO] >>> GET https://httpbin.org/get | params={'q': 'pytest'} json=None
+2026-12-02 11:33:48,729 [INFO] <<< status=200 | body={
+  "args": {
+    "q": "pytest"
+  },
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "GET",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/get?q=pytest"
+}
+
+2026-12-02 11:33:48,755 [INFO] >>> POST https://httpbin.org/post | params=None json={'hello': 'world', 'num': 1}
+2026-12-02 11:33:49,026 [INFO] <<< status=200 | body={
+  "args": {},
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Content-Length": "28",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "POST",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/post",
+  "data": "{\"hello\": \"world\", \"num\": 1}",
+  "files": {},
+  "form": {},
+  "json": {
+    "hello": "world",
+    "num": 1
+  }
+}
+
+2026-12-02 11:33:49,029 [INFO] >>> POST https://httpbin.org/post | params=None json={'user': {'name': 'tester', 'age': 18}}
+2026-12-02 11:33:49,357 [INFO] <<< status=200 | body={
+  "args": {},
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Content-Length": "39",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  },
+  "method": "POST",
+  "origin": "177.2.184.112",
+  "url": "https://httpbin.org/post",
+  "data": "{\"user\": {\"name\": \"tester\", \"age\": 18}}",
+  "files": {},
+  "form": {},
+  "json": {
+    "user": {
+      "age": 18,
+      "name": "tester"
+    }
+  }
+
+2026-12-02 11:33:49,360 [INFO] >>> GET https://httpbin.org/status/404 | params=None json=None
+2026-12-02 11:33:49,648 [INFO] <<< status=404 | body=
+2026-12-02 11:33:49,651 [INFO] >>> GET https://httpbin.org/headers | params=None json=None
+2026-12-02 11:33:49,920 [INFO] <<< status=200 | body={
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Encoding": "gzip, deflate",
+    "Authorization": "Bearer demo-token",
+    "Host": "httpbin.org",
+    "User-Agent": "api-test-framework/1.0"
+  }
+}
+
+2026-12-02 13:48:26,797 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/supplier.rfq.op.query/execute | params=None json={'page': 1, 'size': 20, 'dsl': {'order': [{'field': 'deadline_at', 'direction': 'asc'}], 'where': {'op': 'in', 'field': 'status', 'value': ['draft', 'sent', 'closed']}, 'select': ['id', 'code', 'title', 'department.name', 'deadline_at', 'effective_status', 'target_supplier_count', 'quoted_supplier_count']}}
+2026-12-02 13:48:26,826 [INFO] <<< status=401 | body={"code":401,"msg":"Not authenticated","data":null,"trace_id":"e93d7615-dc7c-4c21-a212-6605bbb527dd"}
+2026-12-08 18:30:22,949 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-08 18:30:23,271 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJkNmY3MGZlOS0xMDAyLTQ4NzMtYTYxNi01YWQzOTdlYjk1MjciLCJleHAiOjE3OTY4MTIyMjMuMzE5NDIsInN1YiI6IjIifQ.5jqwIIL1bPOYBsJ6vWr7i0VJCpqoe8XuV68kAGW-qd4","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJkNmY3MGZlOS0xMDAyLTQ4NzMtYTYxNi01YWQzOTdlYjk1MjciLCJleHAiOjE3OTczMzA2MjMuMzE5ODExLCJzdWIiOiIyIn0.sjMGwaWl1nnqlRzOfCftbKpv-kTUIh4qLwrBsstIeCs","token_type":"bearer","expires_
+2026-12-08 18:30:59,497 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-08 18:30:59,803 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJhZWQ2NDY4Yy0yZDBlLTRkYWMtYWViYS0yNDMyMmRkMzJiNGIiLCJleHAiOjE3OTY4MTIyNTkuODYwODE5LCJzdWIiOiIyIn0.Xqy-sVCdHm03ll6zrTtu5egboNViENxGier0Soj-6vY","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJhZWQ2NDY4Yy0yZDBlLTRkYWMtYWViYS0yNDMyMmRkMzJiNGIiLCJleHAiOjE3OTczMzA2NTkuODYxMjcyLCJzdWIiOiIyIn0.lI8o95nwlt7LecH5zr10F5f2JEZsYjxum1d24SGiWOo","token_type":"bearer","expires
+2026-12-08 18:31:47,106 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-08 18:31:47,446 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIwNjg5MGZkNi1kNjMxLTRjMjAtYmRjYy1mMzBjMmE2OTk3MTEiLCJleHAiOjE3OTY4MTIzMDcuNTAwMjAyLCJzdWIiOiIyIn0.IRkifw2pb5AN1-WV1LkAvd59jEA8AtIWNkJ-2oy2j3g","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIwNjg5MGZkNi1kNjMxLTRjMjAtYmRjYy1mMzBjMmE2OTk3MTEiLCJleHAiOjE3OTczMzA3MDcuNTAwOTc0LCJzdWIiOiIyIn0.8tOJiQkDQai4HVVDWaSmJOCPRlGfv8Yyg3MYn2zhLEw","token_type":"bearer","expires
+2026-12-08 18:32:42,199 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-08 18:32:42,201 [INFO] <<< status=403 | body=
+2026-12-08 18:33:16,122 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-08 18:33:16,423 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIxMGQzYjUxNy1lNjczLTQ2NDUtODEzNi00YzM1NWJlODJlOTciLCJleHAiOjE3OTY4MTIzOTYuNDc5MjQyLCJzdWIiOiIyIn0.nJ1hlEs9vAJjfZkqnnOFKoxVrZ3GVzIb9Che16uqLSg","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIxMGQzYjUxNy1lNjczLTQ2NDUtODEzNi00YzM1NWJlODJlOTciLCJleHAiOjE3OTczMzA3OTYuNDc5NjcxLCJzdWIiOiIyIn0.H3CJZC-pzLYWRaoO3vI3RgTh4Ep_o5IuvmbEoyeGayw","token_type":"bearer","expires
+2026-12-08 18:49:47,147 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-08 18:49:47,554 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJkYjNmZjNhYi01OGYwLTRlOTQtODdiZS0xZDgyMThiNDViOWEiLCJleHAiOjE3OTY4MTMzODcuNTQxOTgyLCJzdWIiOiIyIn0.R1IMzgKaPGzi39LZW_3khVec7ZBQf_-nXreYVVkbPus","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJkYjNmZjNhYi01OGYwLTRlOTQtODdiZS0xZDgyMThiNDViOWEiLCJleHAiOjE3OTczMzE3ODcuNTQyNTY1LCJzdWIiOiIyIn0.zk9OeKazQd9DjIXlPYugCvY4j5R81GxTq9J3dtVZbls","token_type":"bearer","expires
+2026-12-08 18:49:47,556 [INFO] >>> GET http://192.168.1.101:8020/api/v1/system/operation/collaboration.work_item.op.query_mine/execute | params=None json=None
+2026-12-08 18:49:47,594 [INFO] <<< status=405 | body={"code":405,"msg":"Method Not Allowed","data":null,"trace_id":"c2c37870-7463-474c-9f2d-3282624b0c4d"}
+2026-12-09 10:55:02,508 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-09 10:55:02,848 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI3YzZiYTAxZi1jN2QzLTQzZWQtOWM5ZC0yODViZDE5M2U1MzciLCJleHAiOjE3OTY4NzEzMDIuODk2NDgyLCJzdWIiOiIyIn0.OZvH3zEJDO5Me8X-l3HEsVx4Sxc_z1ilQaPmXTGNn8Q","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI3YzZiYTAxZi1jN2QzLTQzZWQtOWM5ZC0yODViZDE5M2U1MzciLCJleHAiOjE3OTczODk3MDIuODk2ODU0LCJzdWIiOiIyIn0.1KlXaOuuAlIuQps4tno_umYqW4q5w8sutQWO5s7sbYE","token_type":"bearer","expires
+2026-12-09 10:55:02,849 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 10:55:03,020 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"405aa2c1e07847f097edba2545f74e20","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-09 11:01:22,768 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-09 11:01:23,166 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJmZjBkMzk1Yy1mNDI1LTQ0MTMtOTI4Zi00MDY5YmZmOWVlYWEiLCJleHAiOjE3OTY4NzE2ODMuMTY4MDM4LCJzdWIiOiIyIn0.ayq9rsD2-FR3I7wztay2Ihp_cKmsfhSXhe4lu2RiPrw","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJmZjBkMzk1Yy1mNDI1LTQ0MTMtOTI4Zi00MDY5YmZmOWVlYWEiLCJleHAiOjE3OTczOTAwODMuMTY4NDkxLCJzdWIiOiIyIn0.rw8kVUOrV4KiVN9PrtY6j5b7bUpJ9BJhP6U6x77tHaw","token_type":"bearer","expires
+2026-12-09 11:01:23,167 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 11:01:23,355 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"c81c662ee4c6439a9a766fb0d505236e","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-09 11:05:19,418 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-09 11:05:19,745 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIzNDBiMjIyYy00NWYxLTQ4YWItOWY4MS0yZTg2OGYzOTgyNWYiLCJleHAiOjE3OTY4NzE5MTkuODAwMDU1LCJzdWIiOiIyIn0.Ovp55eYgF1KqLTRBb4KVsng-UDGzgylrSwpcEelFcbM","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIzNDBiMjIyYy00NWYxLTQ4YWItOWY4MS0yZTg2OGYzOTgyNWYiLCJleHAiOjE3OTczOTAzMTkuODAwNDksInN1YiI6IjIifQ.NkNrwVNKAFWKGcPkF9vInyRj4E8dgMMg8Yzef08_HVk","token_type":"bearer","expires_
+2026-12-09 11:05:19,747 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 11:05:19,916 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"9895973e23c04515aa08c722da516e3c","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-09 11:06:26,730 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-09 11:06:27,048 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJhNTk0OGEzZC05NDU0LTQ5MmEtYjQwYS01ZTc4MDA1YThhY2EiLCJleHAiOjE3OTY4NzE5ODcuMTA1NTU5LCJzdWIiOiIyIn0.6bRiNb484hawvecCPRWJ_DwLNKg9u0yd-hf3eDd9f3E","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJhNTk0OGEzZC05NDU0LTQ5MmEtYjQwYS01ZTc4MDA1YThhY2EiLCJleHAiOjE3OTczOTAzODcuMTA1OTI1LCJzdWIiOiIyIn0.EgBnFkPhv8nkQ7yFk_fSzXQK4k-0w6k5l49JBVPDuHw","token_type":"bearer","expires
+2026-12-09 11:06:27,049 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 11:06:27,219 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"875e9e4c2225484d9127e79ddec705c5","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-09 11:16:53,983 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-09 11:16:54,282 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJmMWZjMjg1Yi02YzY1LTQxYjMtOGMwNi0wYTZjM2E2YjJjNGUiLCJleHAiOjE3OTY4NzI2MTQuMzMyNjUyLCJzdWIiOiIyIn0.g85IXz4kpuF627tdwO_Tm5w03n1-mySIdWry-HEYCDU","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJmMWZjMjg1Yi02YzY1LTQxYjMtOGMwNi0wYTZjM2E2YjJjNGUiLCJleHAiOjE3OTczOTEwMTQuMzMzNjUyLCJzdWIiOiIyIn0.QPIeXo2JAier0P8xZMIrIhwgCjtqAOhrsjXKXWj23eo","token_type":"bearer","expires
+2026-12-09 11:16:54,284 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 11:16:54,462 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"6f871b7f7fb0424398c5db4aee433de7","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-09 11:17:48,619 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-09 11:17:48,948 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIzNjM1M2Q5Mi0xZjJkLTQzZjMtYjQyOS0zY2RlNzMzMDM1NzEiLCJleHAiOjE3OTY4NzI2NjguOTk2MjA5LCJzdWIiOiIyIn0.YvXPnskTsbT-9umitZUW7iuA1-ZoDlPmLOBya2gVUcI","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIzNjM1M2Q5Mi0xZjJkLTQzZjMtYjQyOS0zY2RlNzMzMDM1NzEiLCJleHAiOjE3OTczOTEwNjguOTk2Niwic3ViIjoiMiJ9.67ONtMAFVJO5nvx2gfTBHzvVx6avzofa_Z28VxBVGlc","token_type":"bearer","expires_in
+2026-12-09 11:17:48,950 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 11:17:49,192 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"6200bd735d4d4634a1ed16987b390415","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-09 11:25:52,062 [INFO] >>> GET http://192.168.1.101:8020/get | params={'q': 'pytest'} json=None
+2026-12-09 11:25:52,078 [INFO] <<< status=200 | body=<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<link rel="stylesheet" href="/umi.css">
+<script src="/orbit-config.js"></script>
+<script src="/preload_helper.js"></script>
+</head>
+<body>
+<div id="root"></div>
+<script src="/umi.js"></script>
+</body>
+</html>
+2026-12-09 11:25:52,095 [INFO] >>> POST http://192.168.1.101:8020/post | params=None json={'hello': 'world', 'num': 1}
+2026-12-09 11:25:52,101 [INFO] <<< status=405 | body=<html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx/1.27.5</center>
+</body>
+</html>
+
+2026-12-09 11:25:52,102 [INFO] >>> POST http://192.168.1.101:8020/post | params=None json={'user': {'name': 'tester', 'age': 18}}
+2026-12-09 11:25:52,106 [INFO] <<< status=405 | body=<html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx/1.27.5</center>
+</body>
+</html>
+
+2026-12-09 11:25:52,110 [INFO] >>> GET http://192.168.1.101:8020/status/404 | params=None json=None
+2026-12-09 11:25:52,115 [INFO] <<< status=200 | body=<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<link rel="stylesheet" href="/umi.css">
+<script src="/orbit-config.js"></script>
+<script src="/preload_helper.js"></script>
+</head>
+<body>
+<div id="root"></div>
+<script src="/umi.js"></script>
+</body>
+</html>
+2026-12-09 11:25:52,116 [INFO] >>> GET http://192.168.1.101:8020/headers | params=None json=None
+2026-12-09 11:25:52,120 [INFO] <<< status=200 | body=<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<link rel="stylesheet" href="/umi.css">
+<script src="/orbit-config.js"></script>
+<script src="/preload_helper.js"></script>
+</head>
+<body>
+<div id="root"></div>
+<script src="/umi.js"></script>
+</body>
+</html>
+2026-12-09 11:25:52,128 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-09 11:25:52,442 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJhNjNjZGU0YS1jYjMwLTQ3MTEtYmU2MS0zNGFmM2YxYjUyOGUiLCJleHAiOjE3OTY4NzMxNTIuNDg0MDcsInN1YiI6IjIifQ.gy0oeuBM-Iaec0rB9_ykGp9ArxUGIPyDuXTBBEwU7PI","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJhNjNjZGU0YS1jYjMwLTQ3MTEtYmU2MS0zNGFmM2YxYjUyOGUiLCJleHAiOjE3OTczOTE1NTIuNDg0NjYzLCJzdWIiOiIyIn0.ZJ0JFdwdVDEMT-Bdr0IluR9e-2vjDsPWuvTz44njnxI","token_type":"bearer","expires_
+2026-12-09 11:25:52,443 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 11:25:52,642 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"7e839f55bc2a461a86b7450180dd7ceb","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-09 11:30:26,117 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-09 11:30:26,449 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJlZjg0YzFmNy0yZDcxLTQ5MjEtYTIwZi00MmEwMTAyODIxM2UiLCJleHAiOjE3OTY4NzM0MjYuNDg5MTgxLCJzdWIiOiIyIn0.lXkEqqU6T3cTiSQtbDh2Af2yLS1VlYP4K2TrwSpJ_2U","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJlZjg0YzFmNy0yZDcxLTQ5MjEtYTIwZi00MmEwMTAyODIxM2UiLCJleHAiOjE3OTczOTE4MjYuNDg5NzMyLCJzdWIiOiIyIn0.MQY5NEQkRrQhs_IIh7bDHXbiAy2QzmZNayFv4cjuayc","token_type":"bearer","expires
+2026-12-09 11:30:26,452 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 11:30:26,647 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"6b47c713ae484e829f2cdf893a7beb62","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-09 11:31:15,664 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-09 11:31:16,652 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI0YTEyMjI4OS1hZDUyLTQ2ZTUtYjA3NS05ZTMyOGQ2NGQ2YjIiLCJleHAiOjE3OTY4NzM0NzYuMDQ4OSwic3ViIjoiMjMifQ.w5iiMCfVS9lshfkfrL5kZ5MdhSTQpFCyGy2n4EYWh2Q","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI0YTEyMjI4OS1hZDUyLTQ2ZTUtYjA3NS05ZTMyOGQ2NGQ2YjIiLCJleHAiOjE3OTczOTE4NzYuMzUzMDExLCJzdWIiOiIyMyJ9.GVVPsz2CS4nM6eikHd9GXk8A8Gd-Dflt5zsVgHvrDOo","token_type":"bearer","expires
+2026-12-09 11:31:16,659 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-09 11:31:16,831 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"50fa706095d8440faf10f52db09add9d","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 10:33:41,331 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 10:33:42,344 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIwN2JlZTZkZS01N2EwLTRhZWUtYmE5OS1jMmJhZTI1Y2RiYjgiLCJleHAiOjE3OTY5NTY0MjEuNzE2MzU1LCJzdWIiOiIyMyJ9.Y4t4fTeKBy4uFRPuPZIhfWuXW_tAj76xFa5mZgrlKNc","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIwN2JlZTZkZS01N2EwLTRhZWUtYmE5OS1jMmJhZTI1Y2RiYjgiLCJleHAiOjE3OTc0NzQ4MjIuMDM5MDQ5LCJzdWIiOiIyMyJ9.xYqtoCnqKD-ZPqt3Sf8DWr41_yCTW9whe3fsYf7HGo8","token_type":"bearer","expir
+2026-12-10 10:33:42,349 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 10:33:42,583 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"b6296c282e8f4a878e63569d136f4eaa","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 10:34:55,932 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 10:34:56,966 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI0YTBkMDU2ZC02MTdkLTRhZGEtYTgwNy0xZjI4NDZlMjk5MjIiLCJleHAiOjE3OTY5NTY0OTYuMzQ2ODg2LCJzdWIiOiIyMyJ9.OWp_GaKjjD9knihGadU0VcPRiReOTTB_dwyKqvpT3aQ","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI0YTBkMDU2ZC02MTdkLTRhZGEtYTgwNy0xZjI4NDZlMjk5MjIiLCJleHAiOjE3OTc0NzQ4OTYuNjU2MzI5LCJzdWIiOiIyMyJ9.VNalB7Z5K12wYfI11HHw1X6p3epq6CY92CvKdrujNXM","token_type":"bearer","expir
+2026-12-10 10:34:56,971 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 10:34:57,311 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"21e336ebfaf241e0aafd556e09768903","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:26:22,601 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 11:26:23,659 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJlNGM0NGZkZC00Mzk4LTRkNzgtYjdhOC05ZmRhNmQ2MjhhZDgiLCJleHAiOjE3OTY5NTk1ODIuOTg4MjIzLCJzdWIiOiIyMyJ9.l1BhS0Iahrsb8an39s2KTBmRRR-ubi9m60DPa-Z1Uto","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJlNGM0NGZkZC00Mzk4LTRkNzgtYjdhOC05ZmRhNmQ2MjhhZDgiLCJleHAiOjE3OTc0Nzc5ODMuMzE5MTA2LCJzdWIiOiIyMyJ9.XcXnuclscn_TNRR2lX58kN5CzWTtD51sSRHxWsPuGCc","token_type":"bearer","expir
+2026-12-10 11:26:23,663 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:26:23,866 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"005440a2edac4ef88eb2ae07b0a4e55e","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:27:03,737 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 11:27:03,755 [INFO] <<< status=502 | body=<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.27.5</center>
+</body>
+</html>
+
+2026-12-10 11:28:38,692 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 11:28:39,781 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI1MjVhYThlYy02MTIzLTQ5NjUtYWJjNi03YjA5MWE3MDhhODMiLCJleHAiOjE3OTY5NTk3MTkuMTA2Nzk2LCJzdWIiOiIyMyJ9.4NVt8VcaVjGlXuW-uxDnyLvtVENHVMQp6XOYtCkgsRE","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI1MjVhYThlYy02MTIzLTQ5NjUtYWJjNi03YjA5MWE3MDhhODMiLCJleHAiOjE3OTc0NzgxMTkuNDMxODIxLCJzdWIiOiIyMyJ9.QPpTAbmHuefONgydvIoNgiIOLxeh-4qvKNo27Gp2ziw","token_type":"bearer","expir
+2026-12-10 11:28:39,786 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:28:40,538 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"0e91b08292374a9ba43624efcdaac636","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:36:20,198 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 11:36:21,291 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIwYTIyMjkwNC1kZTY3LTQ3Y2MtYjBkNS0yYjNlZWM2MWM1NjIiLCJleHAiOjE3OTY5NjAxODAuNTk0MDM4LCJzdWIiOiIyMyJ9.CLamr1scHEF4JZ6KfaWO3J9mhlnuoFAGj35lfOM0jq4","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIwYTIyMjkwNC1kZTY3LTQ3Y2MtYjBkNS0yYjNlZWM2MWM1NjIiLCJleHAiOjE3OTc0Nzg1ODAuODk5Njk1LCJzdWIiOiIyMyJ9.dfRDYygudwuZouLFRydGNXXuMMojIffeXVFmgFbghX8","token_type":"bearer","expir
+2026-12-10 11:36:21,293 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:36:21,494 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"0b72471aa11449b088fa0e82d0e7743e","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:36:21,498 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000004', 'password': '111111'}
+2026-12-10 11:36:22,496 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJiZDA2MDhkMC0yOGZhLTQzMzktYjZjZC0xNzQyYzU2YzgzNzEiLCJleHAiOjE3OTY5NjAxODEuODQwNSwic3ViIjoiNiJ9.oxTYS2wcue8ASZyLMAJ-5P9GNHQpLuIdAYPR0rqJ788","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJiZDA2MDhkMC0yOGZhLTQzMzktYjZjZC0xNzQyYzU2YzgzNzEiLCJleHAiOjE3OTc0Nzg1ODIuMTUwOTk1LCJzdWIiOiI2In0.vcBOlF8Zmsa8Xg8t4zLXKWrfm7tQ-lX8XQ4EILrCV74","token_type":"bearer","expires_in
+2026-12-10 11:36:22,496 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:36:22,639 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"070b2389ce2e43c7b89b82a568da3050","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:42:40,154 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 11:42:41,160 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIyOWNhMTczMy1iNjMwLTQxYjgtYjI4NS0zMTU3MDJkMzJhMGMiLCJleHAiOjE3OTY5NjA1NjAuNTI1NTM0LCJzdWIiOiIyMyJ9.aXf4Ao2Jmnm14y1zvSYOvRkesRxT4mkYDr3RxoADaN4","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIyOWNhMTczMy1iNjMwLTQxYjgtYjI4NS0zMTU3MDJkMzJhMGMiLCJleHAiOjE3OTc0Nzg5NjAuODMyMDg4LCJzdWIiOiIyMyJ9.ydVeenoT7IPCff_XPq1DA3O91ilmnhj7EI5bPcVdMpE","token_type":"bearer","expir
+2026-12-10 11:42:41,165 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:42:41,376 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"3a347c99b33843fa8549ddaf74d0b94e","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:42:41,380 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000004', 'password': '111111'}
+2026-12-10 11:42:42,283 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI0MzlkODY0Mi0yYmMxLTRhNTQtOTNlNC05N2EwZTBiNjg4OWQiLCJleHAiOjE3OTY5NjA1NjEuNzI5NTc3LCJzdWIiOiI2In0.JKt7Xk7-UeZOvjxsyIDjmIId8ndqk8dbsaT8xwlpPO8","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI0MzlkODY0Mi0yYmMxLTRhNTQtOTNlNC05N2EwZTBiNjg4OWQiLCJleHAiOjE3OTc0Nzg5NjIuMDI5NDI0LCJzdWIiOiI2In0.0X3rUWRfs9J0-gs0kipllFYYWVTukid_wEhjc6ZWooA","token_type":"bearer","expires
+2026-12-10 11:42:42,284 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:42:42,390 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"d1c2f8a289d848d7bff561d036dfc280","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:45:36,000 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-10 11:45:36,330 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI4NjJlZDViMy01NmNmLTRlNTctOWIyNC1hZDI0YzA4OWI1ODUiLCJleHAiOjE3OTY5NjA3MzYuMzcyMjc0LCJzdWIiOiIyIn0.JPKaI6e056JTO1Di8I0eBQwdD4zg-hURcVkITdTGoN4","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI4NjJlZDViMy01NmNmLTRlNTctOWIyNC1hZDI0YzA4OWI1ODUiLCJleHAiOjE3OTc0NzkxMzYuMzcyNjg1LCJzdWIiOiIyIn0.NFlPNbuq5QIl4wDQ-jL_9NCenGNIkK31ehuSpkX6ixY","token_type":"bearer","expires
+2026-12-10 11:45:36,331 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:45:36,505 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"999591feeeac46b384c6a78e2ec3f224","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:45:36,549 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 11:45:37,524 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIwMTVkYTdjYy1hZGFhLTQ2MmQtOGZjZS04ZTY0YjYyOTQ1ZmYiLCJleHAiOjE3OTY5NjA3MzYuOTEzNzA3LCJzdWIiOiIyMyJ9.tPuC7YvlpBtkNUm-5r1AMluCogPngvrcSPuoA6kh2Gw","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiIwMTVkYTdjYy1hZGFhLTQ2MmQtOGZjZS04ZTY0YjYyOTQ1ZmYiLCJleHAiOjE3OTc0NzkxMzcuMjI1NjMsInN1YiI6IjIzIn0._aZ2IJ1An2lr_9J89da8yeReIPxVlCMqvNBrlGckOEY","token_type":"bearer","expire
+2026-12-10 11:45:37,528 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:45:37,811 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"dccd34bf39e349078ddf05b20500ffac","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:45:37,815 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000004', 'password': '111111'}
+2026-12-10 11:45:38,767 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI1YzcyM2MzYy0xYzc5LTQ3ZTktYmQwMS1iNjQ3NmFlNWM2MDkiLCJleHAiOjE3OTY5NjA3MzguMTY4OTk4LCJzdWIiOiI2In0.yAaLmcxrBqkl4x6U1GRbYxHG9_ccM5FGW2RFHYvI0lQ","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI1YzcyM2MzYy0xYzc5LTQ3ZTktYmQwMS1iNjQ3NmFlNWM2MDkiLCJleHAiOjE3OTc0NzkxMzguNDU1NjYzLCJzdWIiOiI2In0.t3-xz5ulyW2Jz9WGVQoWjMi9h2WCdQvCAYXQMaiUZ5w","token_type":"bearer","expires
+2026-12-10 11:45:38,768 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:45:38,906 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"a8c345ee112d46ed90b236397cc81b71","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:46:33,598 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'admin', 'password': 'admin'}
+2026-12-10 11:46:33,926 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI0MTExMjkxMC1jZTM1LTQ4MmMtOWJmMi04NDg0MmM2MWM3N2QiLCJleHAiOjE3OTY5NjA3OTMuOTU5NDE5LCJzdWIiOiIyIn0.g8if2cVp4OafBvZEf7BKZeFReCliOVTdLfmBJtRq0tA","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiI0MTExMjkxMC1jZTM1LTQ4MmMtOWJmMi04NDg0MmM2MWM3N2QiLCJleHAiOjE3OTc0NzkxOTMuOTU5ODEzLCJzdWIiOiIyIn0.RL46YLnecZ0XcXOGvD4prIVBi7MhlS71rxCOyKz-6mM","token_type":"bearer","expires
+2026-12-10 11:46:33,927 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:46:34,124 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"ca1c4740a9404a4c9d56b7a5b84f54ad","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:46:34,132 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000006', 'password': '111111'}
+2026-12-10 11:46:35,201 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJkNGE3MjBmNS1hNWNjLTQ5YTItODliMS0yNDYzNjgyOGRmNTQiLCJleHAiOjE3OTY5NjA3OTQuNTM0NDMzLCJzdWIiOiIyMyJ9.DtXfRbJpLB0pXPHD60h6HUUbFpzDqMdiS-wwJ39kmsQ","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJkNGE3MjBmNS1hNWNjLTQ5YTItODliMS0yNDYzNjgyOGRmNTQiLCJleHAiOjE3OTc0NzkxOTQuODM4MzUxLCJzdWIiOiIyMyJ9.gXPcvRl8axlgP3YK5MRhKkumkAIouZm_oUCKHBXRYPw","token_type":"bearer","expir
+2026-12-10 11:46:35,206 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:46:35,398 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"e3ba0abfb0e441808944b9945a3c4304","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
+2026-12-10 11:46:35,401 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/auth/sign-in | params=None json={'username': 'A000004', 'password': '111111'}
+2026-12-10 11:46:36,339 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJhZWJkZmFmMi1jNzlkLTQ5M2UtOTZmNC02ZWRmMzQzZTU3MTEiLCJleHAiOjE3OTY5NjA3OTUuNzczNDE1LCJzdWIiOiI2In0.P3RIkEMB_zMMSJHZMsHypS9O6IhTi90xrhlak85NxqM","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uX3V1aWQiOiJhZWJkZmFmMi1jNzlkLTQ5M2UtOTZmNC02ZWRmMzQzZTU3MTEiLCJleHAiOjE3OTc0NzkxOTYuMDc2MTEzLCJzdWIiOiI2In0.R6XERqPOCbvYALzbwwYycgJJc8xzLQxzjZV0VKzfxL0","token_type":"bearer","expires
+2026-12-10 11:46:36,339 [INFO] >>> POST http://192.168.1.101:8020/api/v1/system/operation/ui.menu.op.tree/execute | params=None json={}
+2026-12-10 11:46:36,453 [INFO] <<< status=200 | body={"code":200,"msg":"请求成功","data":{"execution_id":"99567115227d440bab496af1c380805c","status":"succeeded","result":[{"id":3,"parent_id":null,"code":"system.workbench.ui.menu.main","name":"工作台","domain":null,"domain_info":null,"icon":null,"sequence":10,"section":null,"action_id":29,"permission_codes":["ui.menu.perm.workbench"],"visible":true,"show_in_all_modules":true,"unified_settings":false,"active":true,"action":{"id":29,"code":"system.workbench.ui.action.main","name":"打开工作台","action_type":"view
