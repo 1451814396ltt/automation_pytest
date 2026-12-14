@@ -19,8 +19,11 @@ class SQLClient:                       # MySQL 和 PG 共用，占位符都是 %
     def close(self): self.conn.close()
 
 
-def mysql_client(): return SQLClient(pymysql.connect(**MYSQL))
-def pg_client():    return SQLClient(psycopg2.connect(**PG))
+def mysql_client():
+    return SQLClient(pymysql.connect(**MYSQL))
+
+def pg_client():
+    return SQLClient(psycopg2.connect(**PG))
 
 
 class MongoWrapper:
@@ -35,7 +38,14 @@ class MongoWrapper:
 
 
 class RedisWrapper:
-    def __init__(self): self.client = redis_lib.Redis(**REDIS)
-    def query(self, key):        return self.client.get(key)
-    def execute(self, op, *args): return getattr(self.client, op)(*args)
-    def close(self):             self.client.close()
+    def __init__(self):
+        self.client = redis_lib.Redis(**REDIS)
+
+    def query(self, key):
+        return self.client.get(key)
+
+    def execute(self, op, *args):
+        return getattr(self.client, op)(*args)
+
+    def close(self):
+        self.client.close()

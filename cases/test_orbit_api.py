@@ -3,13 +3,24 @@ import pytest
 from cases.conftest import load_yaml
 from utils.assertions import assert_status_code, assert_json_contains
 
-
-def test_department_statistics():
+def test_department_statistics(logged_in_client, pg_db, mysql_db):
     """
     部门数统计
     :return:
     """
-    resp = api_client.get("/api/v1/system/operation/supplier.rfq.op.query/execute")
+    client = logged_in_client("A000006", "111111")
+    payload = {"page":1,"size":200,"dsl":{"include_archived":True,"select":["id","active","parent_id","company.name","manager_id","manager.working_id","name","manager.name","manager.portrait_id","note","parent.name","complete_name","employer_partner_id"],"order":[{"field":"id","direction":"asc"}]}}
+    resp = client.post("/api/v1/system/operation/hr.department.op.query/execute", json=payload)
+    assert_status_code(resp, 200)
+    body = resp.json()
+    api_count = body["data"]["result"]["total"]
+    print("api_count: ", api_count)
+    # 查数据库拿部门总数
+    rows = pg_db.query("SELECT COUNT(*) AS cnt FROM hr_department")   #postgresql
+    db_count = rows[0]["cnt"]
+    print("db_count: ", db_count)
+    rows_msq = mysql_db.query("SELECT COUNT(*) AS cnt FROM atp_project")   #mysql
+    print("rows_msq: ", rows_msq)
 
 # def test_get_user(api_client):
 #     resp = api_client.get("/api/v1/system/operation/supplier.rfq.op.query/execute")       # ① 换成你的接口路径
