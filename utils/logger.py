@@ -1,8 +1,8 @@
-"""简单日志：同时输出到控制台和 reports/test.log。"""
+"""日志工具：同时输出到控制台和 report/test.log。"""
 import logging
 from pathlib import Path
 
-LOG_DIR = Path(__file__).resolve().parents[1] / "reports"
+LOG_DIR = Path(__file__).resolve().parents[1] / "report"
 if not LOG_DIR.exists():
     LOG_DIR.mkdir(parents=True, exist_ok=True)
 

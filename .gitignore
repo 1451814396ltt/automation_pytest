@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# IDE / 系统
+.idea/
+.DS_Store
+
+# 旧结构残留（重构前目录）
+cases/
+common/
+testdata/
+reports/
+
+# 测试报告：产物不入库，保留目录本身
+report/*
+!report/.gitkeep

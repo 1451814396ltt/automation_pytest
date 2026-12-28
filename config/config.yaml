@@ -1,0 +1,36 @@
+# 多环境配置：运行时用环境变量 TEST_ENV 切换（例如 TEST_ENV=dev ./run_tests.sh）
+# 不设置 TEST_ENV 时，使用下面 default 指定的环境
+#
+# 安全约定：数据库密码不写入本文件，统一用环境变量提供：
+#   MYSQL_PASSWORD / PG_PASSWORD / MONGO_PASSWORD / REDIS_PASSWORD
+# （见 config/env.py 中的覆盖逻辑）
+default: dev
+
+dev:
+  base_url: http://192.168.1.101:8020
+  timeout: 10
+  headers:
+    User-Agent: api-test-framework/1.0
+    Accept: application/json
+  db:
+    mysql:
+      host: 127.0.0.1
+      port: 3306
+      user: root
+      password: ""
+      database: atp_pro_db
+      charset: utf8mb4
+    postgresql:
+      host: 192.168.1.101
+      port: 5432
+      user: postgres.unizysoft
+      password: ""
+      dbname: postgres
+    mongo:
+      uri: mongodb://127.0.0.1:27017
+      database: test
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      db: 0
+      password: null

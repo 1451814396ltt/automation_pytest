@@ -1,0 +1,6 @@
+# 登录用例输入数据和预期值。加新场景直接往下面追加一组即可。
+- name: 管理员登录成功
+  username: admin
+  password: admin
+  expect_status: 200
+  expect_code: 200

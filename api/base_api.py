@@ -4,7 +4,7 @@ from urllib.parse import urljoin
 
 import requests
 
-from common.logger import logger
+from utils.logger import logger
 
 
 class ApiClient:
