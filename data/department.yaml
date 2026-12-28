@@ -1,0 +1,28 @@
+# 部门统计用例数据：接口入参、账号、比对用的 SQL
+username: A000006
+password: "111111"
+payload:
+  page: 1
+  size: 200
+  dsl:
+    include_archived: true
+    select:
+      - id
+      - active
+      - parent_id
+      - company.name
+      - manager_id
+      - manager.working_id
+      - name
+      - manager.name
+      - manager.portrait_id
+      - note
+      - parent.name
+      - complete_name
+      - employer_partner_id
+    order:
+      - field: id
+        direction: asc
+sql:
+  postgresql: "SELECT COUNT(*) AS cnt FROM hr_department"
+  mysql: "SELECT COUNT(*) AS cnt FROM atp_project"
